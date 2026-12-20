@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vortex-companion"
+version = "0.2.0"
+description = "VORTEX — Local-First, Privacy-First Personal AI Desktop Companion for Windows"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "PySide6>=6.8,<7",
+    "psutil>=6.0,<8",
+    "nvidia-ml-py>=12.560",
+    "SQLAlchemy>=2.0,<3",
+    "alembic>=1.13,<2",
+    "pydantic>=2.7,<3",
+    "pydantic-settings>=2.3,<3",
+    "APScheduler>=3.10,<4",
+    "keyring>=25.0,<26",
+    "cryptography>=43.0",
+    "httpx>=0.27,<1",
+    "Jinja2>=3.1,<4",
+    "fpdf2>=2.8,<3",
+    "Pillow>=10.4",
+    "numpy>=1.26",
+    "mss>=9.0",
+    "pytesseract>=0.3.10",
+    "opencv-python-headless>=4.10",
+    "google-auth>=2.30",
+    "google-auth-oauthlib>=1.2",
+    "google-api-python-client>=2.140",
+    "pywin32>=306; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-qt>=4.4",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+qt_api = "pyside6"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 115
+extend-exclude = ["database/migrations/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["B008", "E501"]

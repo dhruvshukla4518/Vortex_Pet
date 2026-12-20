@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="VORTEX Neural Command Deck Animated Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060912"/>
+      <stop offset="50%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111829"/>
+    </linearGradient>
+    <linearGradient id="cyanViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#35D9F5"/>
+      <stop offset="50%" stop-color="#6B9EFF"/>
+      <stop offset="100%" stop-color="#9875FF"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#35D9F5" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#35D9F5" stop-opacity="0.35"/>
+      <stop offset="75%" stop-color="#9875FF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Top & Bottom Accent Lines -->
+  <rect x="24" y="1" width="1152" height="2" fill="url(#cyanViolet)" opacity="0.65"/>
+  <rect x="24" y="317" width="1152" height="2" fill="url(#cyanViolet)" opacity="0.45"/>
+
+  <!-- Animated Neural Pulse Wave -->
+  <path d="M 40 250 Q 190 215, 340 250 T 640 250 T 940 250 T 1160 250"
+        fill="none" stroke="#35D9F5" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 40 262 Q 210 285, 380 262 T 720 262 T 1060 262 T 1160 262"
+        fill="none" stroke="#9875FF" stroke-width="1.2" stroke-opacity="0.3" stroke-dasharray="8 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="36" dur="3.2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Animated VORTEX Core Orb (Left Centerpiece) -->
+  <g transform="translate(185, 152)">
+    <circle r="92" fill="url(#coreGlow)">
+      <animate attributeName="r" values="84;96;84" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Outer Dashed Ring -->
+    <circle r="70" fill="none" stroke="#35D9F5" stroke-width="1.5" stroke-opacity="0.55" stroke-dasharray="18 10 6 10">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Middle Violet Ring -->
+    <circle r="54" fill="none" stroke="#9875FF" stroke-width="2" stroke-opacity="0.7" stroke-dasharray="28 14">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Inner Core Ring -->
+    <circle r="34" fill="#0B1220" stroke="#35D9F5" stroke-width="2.5" filter="url(#softGlow)">
+      <animate attributeName="r" values="32;36;32" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Innermost Energy Dot -->
+    <circle r="12" fill="#35D9F5" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="10;13;10" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(320, 108)">
+    <rect x="0" y="-26" width="210" height="24" rx="12" fill="#151C29" stroke="#35D9F5" stroke-opacity="0.45"/>
+    <circle cx="14" cy="-14" r="4" fill="#35D9F5">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="26" y="-10" fill="#35D9F5" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4">
+      NEURAL COMMAND DECK v1.0
+    </text>
+
+    <text x="0" y="42" fill="#E8EDF5" font-family="Segoe UI, Space Grotesk, Inter, sans-serif" font-size="56" font-weight="800" letter-spacing="4">
+      VORTEX
+    </text>
+    <text x="275" y="42" fill="url(#cyanViolet)" font-family="Segoe UI, Space Grotesk, Inter, sans-serif" font-size="22" font-weight="600" letter-spacing="1.5">
+      AI DESKTOP COMPANION
+    </text>
+
+    <text x="0" y="78" fill="#8995A8" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="400">
+      Observe. Understand. Remember. Analyse. Assist. — Local-First &amp; Offline-Capable for Windows 10/11
+    </text>
+
+    <!-- Author Attribution Pill -->
+    <g transform="translate(0, 102)">
+      <rect x="0" y="0" width="278" height="30" rx="8" fill="#151C29" stroke="#9875FF" stroke-opacity="0.5"/>
+      <text x="14" y="20" fill="#E8EDF5" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600">
+        Created &amp; Maintained by
+        <tspan fill="#35D9F5">Dhruv Shukla</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+# Environments & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Local runtime data, logs & reports
+data/
+logs/
+reports/
+workspace/temp/
+workspace/sandbox/
+workspace/outputs/
+
+# Secrets & credentials (never commit)
+.env
+*.key
+*.pem
+secrets/
+credentials/
+*client_secret*.json
+*token*.json
+
+*.db
+dist/
+build/

@@ -1,0 +1,44 @@
+{
+  "Idle": {
+    "filename": "idle.png",
+    "fps_active": 12,
+    "fps_battery": 4,
+    "exists": true
+  },
+  "Thinking": {
+    "filename": "thinking.png",
+    "fps_active": 16,
+    "fps_battery": 4,
+    "exists": true
+  },
+  "Working": {
+    "filename": "working.png",
+    "fps_active": 20,
+    "fps_battery": 5,
+    "exists": true
+  },
+  "Happy": {
+    "filename": "happy.png",
+    "fps_active": 24,
+    "fps_battery": 6,
+    "exists": true
+  },
+  "Sleeping": {
+    "filename": "sleeping.png",
+    "fps_active": 4,
+    "fps_battery": 2,
+    "exists": true
+  },
+  "Speaking": {
+    "filename": "speaking.png",
+    "fps_active": 20,
+    "fps_battery": 5,
+    "exists": true
+  },
+  "Alert": {
+    "filename": "alert.png",
+    "fps_active": 24,
+    "fps_battery": 6,
+    "exists": true
+  }
+}
